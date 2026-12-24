@@ -24,4 +24,4 @@ print("Imaginary part:", x.imag)
 <img width="1374" height="582" alt="image" src="https://github.com/user-attachments/assets/bcac003b-d177-491c-8e03-d03082ea819e" />
 
 ## Result
-A complex number was created from two integer inputs using complex(a, b) in Python, and its real (3.0) and imaginary (4.0) parts were printed successfully.
+A complex number was created from two integer inputs using complex(a, b) in Python, and its real (4.0) and imaginary (3.0) parts were printed successfully.
