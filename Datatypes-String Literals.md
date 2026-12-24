@@ -14,4 +14,5 @@ print(moon)
 ## Output
 <img width="1261" height="673" alt="image" src="https://github.com/user-attachments/assets/cbfe10ee-7d8e-4aec-af9d-986a09170273" />
 ## Result
+
 A string was read from the user using input() into moon and printed successfully in Python.
